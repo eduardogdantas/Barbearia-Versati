@@ -4313,6 +4313,8 @@ def not_found_error(error):
         "mensagem": "Recurso ou rota não encontrada.",
     }), 404
 
+from monitor import registrar_monitor
+registrar_monitor(app, get_db_connection, _hoje_local)
 
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", 5000))
